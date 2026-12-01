@@ -1,5 +1,19 @@
 [
   {
+    "id": "pub-2027-magnet",
+    "year": 2027,
+    "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+    "authors": "Boou Jiang, Yichen Hao, Xiangyu Zou, Wen Xia",
+    "venue": "AAAI",
+    "citation": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027). Accepted; proceedings forthcoming.",
+    "url": "",
+    "links": [],
+    "bibtex": "",
+    "topics": [
+      "ai-systems"
+    ]
+  },
+  {
     "id": "pub-2027-b17549bc5d",
     "year": 2027,
     "title": "Improving Compression Ratio of Lossy Compression for HPC via Modeling-Based Arithmetic Coding",
